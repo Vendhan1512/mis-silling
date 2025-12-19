@@ -1,0 +1,97 @@
+[
+  {
+    "product_id": "MF001",
+    "analysis_timestamp": "2025-12-19T08:27:59.372Z",
+    "identified_mismatches": [
+      {
+        "promise_category": "expected_returns",
+        "promise_text": "Our fund targets annual returns of 15-18% over the long term.",
+        "customer_complaint_topic": "low_returns",
+        "severity": "High",
+        "severity_score": 75,
+        "evidence": "Complaint topic 'low_returns' detected with dissatisfaction index 0.75"
+      },
+      {
+        "promise_category": "risk_level",
+        "promise_text": "This is a medium-risk equity fund suitable for investors with a 5+ year horizon.",
+        "customer_complaint_topic": "high_volatility",
+        "severity": "Medium",
+        "severity_score": 50,
+        "evidence": "Complaint topic 'high_volatility' detected with dissatisfaction index 0.75"
+      },
+      {
+        "promise_category": "fees",
+        "promise_text": "Expense ratio: 1.2% per annum. No hidden charges.",
+        "customer_complaint_topic": "hidden_fees",
+        "severity": "Medium",
+        "severity_score": 50,
+        "evidence": "Complaint topic 'hidden_fees' detected with dissatisfaction index 0.75"
+      },
+      {
+        "promise_category": "lock_in",
+        "promise_text": "No lock-in period. Full liquidity at net asset value.",
+        "customer_complaint_topic": "poor_service",
+        "severity": "Medium",
+        "severity_score": 50,
+        "evidence": "Complaint topic 'poor_service' detected with dissatisfaction index 0.75"
+      },
+      {
+        "promise_category": "exit_loads",
+        "promise_text": "Exit load: 0% if held for 1+ year, 2% within 6 months of purchase.",
+        "customer_complaint_topic": "poor_service",
+        "severity": "Medium",
+        "severity_score": 50,
+        "evidence": "Complaint topic 'poor_service' detected with dissatisfaction index 0.75"
+      },
+      {
+        "promise_category": "capital_protection",
+        "promise_text": "Capital is not guaranteed. Past performance does not guarantee future results.",
+        "severity": "Medium",
+        "severity_score": 50,
+        "evidence": "Complaint topic 'undefined' detected with dissatisfaction index 0.75"
+      }
+    ],
+    "mismatch_count": 6,
+    "overall_mis_selling_risk_score": 63,
+    "risk_level": "High",
+    "customer_dissatisfaction_index": 0.75,
+    "main_complaint_drivers": [
+      "low_returns",
+      "misleading_marketing",
+      "poor_service"
+    ],
+    "product_name": "GrowthMax Equity Fund"
+  },
+  {
+    "product_id": "MF002",
+    "analysis_timestamp": "2025-12-19T08:27:59.374Z",
+    "identified_mismatches": [
+      {
+        "promise_category": "expected_returns",
+        "promise_text": "Historical average returns of 8-10% annually with lower volatility.",
+        "customer_complaint_topic": "low_returns",
+        "severity": "High",
+        "severity_score": 75,
+        "evidence": "Complaint topic 'low_returns' detected with dissatisfaction index 0"
+      },
+      {
+        "promise_category": "lock_in",
+        "promise_text": "Completely open-ended. Withdraw anytime without restrictions.",
+        "customer_complaint_topic": "poor_service",
+        "severity": "Medium",
+        "severity_score": 50,
+        "evidence": "Complaint topic 'poor_service' detected with dissatisfaction index 0"
+      }
+    ],
+    "mismatch_count": 2,
+    "overall_mis_selling_risk_score": 38,
+    "risk_level": "Medium",
+    "customer_dissatisfaction_index": 0,
+    "main_complaint_drivers": [
+      "low_returns",
+      "poor_service",
+      "misleading_marketing"
+    ],
+    "product_name": "SafeReturn Balanced Fund"
+  }
+]

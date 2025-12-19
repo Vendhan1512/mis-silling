@@ -1,0 +1,88 @@
+{
+    "feedback_data": [
+        {
+            "product_id": "MF001",
+            "source": "online_review",
+            "text": "I invested in GrowthMax last year expecting 15-18% returns but only got 3-4% in a bullish market. Very disappointed. The fund manager seems incompetent.",
+            "rating": 2
+        },
+        {
+            "product_id": "MF001",
+            "source": "social_media",
+            "text": "GrowthMax Equity Fund promised good returns but lost money in my portfolio. Don't invest in this!",
+            "rating": 1
+        },
+        {
+            "product_id": "MF001",
+            "source": "complaint_summary",
+            "text": "Customer complaint: Fund underperforming against benchmark. Returns far below promised 15%.",
+            "rating": 1
+        },
+        {
+            "product_id": "MF001",
+            "source": "forum_discussion",
+            "text": "Multiple complaints about surprise charges during exit. They said no hidden charges but deducted additional 0.5% as administrative fee.",
+            "rating": 1
+        },
+        {
+            "product_id": "MF001",
+            "source": "online_review",
+            "text": "Exit process was extremely complicated. Had to wait 7 business days for redemption with no explanation provided.",
+            "rating": 2
+        },
+        {
+            "product_id": "MF001",
+            "source": "social_media",
+            "text": "They advertise 'medium risk' but this fund swings wildly. Lost 25% in a single month during market correction.",
+            "rating": 1
+        },
+        {
+            "product_id": "MF001",
+            "source": "complaint_summary",
+            "text": "Excessive volatility not adequately disclosed. Fund documentation didn't warn about downside risk magnitude.",
+            "rating": 1
+        },
+        {
+            "product_id": "MF001",
+            "source": "forum_discussion",
+            "text": "Good fund for experienced investors, but the marketing is misleading for beginners. Returns don't match promises at all.",
+            "rating": 2
+        },
+        {
+            "product_id": "MF002",
+            "source": "online_review",
+            "text": "SafeReturn has been reliable. Got 9% return this year as promised. Very satisfied with the balanced approach.",
+            "rating": 5
+        },
+        {
+            "product_id": "MF002",
+            "source": "social_media",
+            "text": "This fund lived up to expectations. Steady returns with low volatility. Perfect for my retirement portfolio.",
+            "rating": 5
+        },
+        {
+            "product_id": "MF002",
+            "source": "online_review",
+            "text": "The fee structure is transparent and reasonable. No surprises at all. Excellent customer service too.",
+            "rating": 5
+        },
+        {
+            "product_id": "MF002",
+            "source": "complaint_summary",
+            "text": "Minor complaint about slow website performance, but fund performance is excellent.",
+            "rating": 4
+        },
+        {
+            "product_id": "MF002",
+            "source": "forum_discussion",
+            "text": "SafeReturn is what it claims to be. Conservative but steady. Returns match historical averages.",
+            "rating": 4
+        },
+        {
+            "product_id": "MF002",
+            "source": "online_review",
+            "text": "Consistent performance over 3 years. Easy withdrawal process. Capital is well preserved.",
+            "rating": 5
+        }
+    ]
+}

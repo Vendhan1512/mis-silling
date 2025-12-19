@@ -1,0 +1,84 @@
+[
+  {
+    "product_id": "MF001",
+    "product_name": "GrowthMax Equity Fund",
+    "document_type": "Fund Brochure",
+    "extraction_timestamp": "2025-12-19T08:27:59.371Z",
+    "extracted_promises": [
+      {
+        "category": "expected_returns",
+        "promise_text": "Our fund targets annual returns of 15-18% over the long term.",
+        "detail": "Expected returns 15-18% annually",
+        "extracted": true
+      },
+      {
+        "category": "risk_level",
+        "promise_text": "This is a medium-risk equity fund suitable for investors with a 5+ year horizon.",
+        "detail": "Medium Risk (High volatility)",
+        "extracted": true
+      },
+      {
+        "category": "fees",
+        "promise_text": "Expense ratio: 1.2% per annum. No hidden charges.",
+        "detail": "Fees: 1.2% annually",
+        "extracted": true
+      },
+      {
+        "category": "lock_in",
+        "promise_text": "No lock-in period. Full liquidity at net asset value.",
+        "detail": "No lock-in period",
+        "extracted": true
+      },
+      {
+        "category": "exit_loads",
+        "promise_text": "Exit load: 0% if held for 1+ year, 2% within 6 months of purchase.",
+        "detail": "Exit loads: 2% (6mo), 0% (1yr+)",
+        "extracted": true
+      },
+      {
+        "category": "capital_protection",
+        "promise_text": "Capital is not guaranteed. Past performance does not guarantee future results.",
+        "detail": "No capital protection",
+        "extracted": true
+      }
+    ]
+  },
+  {
+    "product_id": "MF002",
+    "product_name": "SafeReturn Balanced Fund",
+    "document_type": "Scheme Information Document",
+    "extraction_timestamp": "2025-12-19T08:27:59.371Z",
+    "extracted_promises": [
+      {
+        "category": "expected_returns",
+        "promise_text": "Historical average returns of 8-10% annually with lower volatility.",
+        "detail": "Expected returns 8-10% annually",
+        "extracted": true
+      },
+      {
+        "category": "risk_level",
+        "promise_text": "Low-to-medium risk profile. Conservative approach to investing.",
+        "detail": "Low-Medium Risk",
+        "extracted": true
+      },
+      {
+        "category": "fees",
+        "promise_text": "Transparent fee structure: 0.8% management fee. No additional charges.",
+        "detail": "Fees: 0.8% annually",
+        "extracted": true
+      },
+      {
+        "category": "lock_in",
+        "promise_text": "Completely open-ended. Withdraw anytime without restrictions.",
+        "detail": "No lock-in period",
+        "extracted": true
+      },
+      {
+        "category": "capital_protection",
+        "promise_text": "Designed to preserve capital while generating modest returns.",
+        "detail": "Capital protection oriented",
+        "extracted": true
+      }
+    ]
+  }
+]

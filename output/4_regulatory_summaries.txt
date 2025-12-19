@@ -1,0 +1,30 @@
+================================================================================
+PRODUCT: GrowthMax Equity Fund
+MIS-SELLING RISK SCORE: 63/100 (High)
+
+KEY FINDINGS:
+- Identified 6 promise-reality gaps
+- Primary gap: expected_returns vs. low_returns
+- Main customer concerns: low_returns, misleading_marketing, poor_service
+
+REGULATORY ACTION:
+- PRIORITY: Immediate investigation recommended
+- Review marketing materials for accuracy
+- Audit customer complaints for patterns
+
+
+================================================================================
+PRODUCT: SafeReturn Balanced Fund
+MIS-SELLING RISK SCORE: 38/100 (Medium)
+
+KEY FINDINGS:
+- Identified 2 promise-reality gaps
+- Primary gap: expected_returns vs. low_returns
+- Main customer concerns: low_returns, poor_service, misleading_marketing
+
+REGULATORY ACTION:
+- PRIORITY: Monitor closely
+- Request clarification on promises
+- Conduct customer satisfaction audit
+
+
